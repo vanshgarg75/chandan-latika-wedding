@@ -145,13 +145,13 @@ export default function App() {
             {/* 3, 4, 5. Couple Names (one by one) */}
             <h1 className="mt-2 flex flex-col items-center font-script text-6xl leading-none text-[#4c6449] drop-shadow-[0_1px_8px_rgba(255,255,255,0.9)]">
               <span className="hero-stagger block opacity-0">
-                {weddingData.couple.bride}
+                {weddingData.couple.groom}
               </span>
               <span className="hero-stagger my-1 block font-serif text-3xl italic text-[#c6a15b] opacity-0">
                 &amp;
               </span>
               <span className="hero-stagger block opacity-0">
-                {weddingData.couple.groom}
+                {weddingData.couple.bride}
               </span>
             </h1>
 
