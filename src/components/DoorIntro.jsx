@@ -255,7 +255,7 @@ export default function DoorIntro({ onStartOpen, onComplete }) {
 
         <div className="relative z-10 flex flex-col items-center justify-center px-6 text-center">
           <span className="font-script text-[42px] leading-none text-[#8f6a3e] drop-shadow-[0_1px_1px_rgba(255,250,240,0.9)]">
-            L<span className="mx-0.5 font-serif text-2xl italic">&amp;</span>C
+            C<span className="mx-0.5 font-serif text-2xl italic">&amp;</span>L
           </span>
 
           <svg
@@ -300,7 +300,7 @@ export default function DoorIntro({ onStartOpen, onComplete }) {
         }`}
       >
         <span className="animate-pulse font-script text-5xl text-[#8f6a3e]">
-          L &amp; C
+          C &amp; L
         </span>
         <span className="mt-3 font-sans text-[10px] font-semibold tracking-[0.26em] text-[#7a6b5d] uppercase">
           Preparing Invitation...
