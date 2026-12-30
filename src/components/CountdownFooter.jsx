@@ -147,7 +147,7 @@ export default function CountdownFooter() {
         </p>
 
         <p className="mt-5 font-serif text-lg tracking-wide text-[#4c6449]">
-          {bride} &amp; {groom}
+          {groom} &amp; {bride}
         </p>
         <p className="mt-1 font-sans text-[10px] font-semibold tracking-[0.22em] text-[#7f8f7a] uppercase">
           With Love from Singla &amp; Garg Families
