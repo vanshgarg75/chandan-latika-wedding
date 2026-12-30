@@ -100,7 +100,7 @@ export default function InvitationArch() {
           {weddingData.couple.bride}
         </h2>
         <p className="arch-reveal mt-1 pb-2 font-serif text-xs tracking-wide text-[#7b6c63]">
-          S/O {weddingData.parents.brideParents}
+          D/O {weddingData.parents.brideParents}
         </p>
       </OrnateArchCard>
     </section>
